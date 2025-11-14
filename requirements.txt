@@ -1,0 +1,12 @@
+transformers
+datasets
+evaluate
+scikit-learn
+sentencepiece
+wandb
+tensorboard
+accelerate
+torch
+numpy
+matplotlib
+tqdm
